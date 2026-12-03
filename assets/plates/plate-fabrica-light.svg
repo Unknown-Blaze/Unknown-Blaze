@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="700" viewBox="0 0 480 700" role="img" aria-labelledby="title desc">
+<title id="title">Autonomous tile-grouting robot system plate</title>
+<desc id="desc">A LiDAR (RPLidar S2E) and GMSL/CSI cameras feed the robot's ROS 2 Humble stack on an NVIDIA Jetson: TensorRT line segmentation, SLAM, Nav2 navigation and behaviour trees drive the grouting run. Releases are built by an ARM64 CI runner and carried to sites without usable Wi-Fi on an encrypted USB drive. LiDAR upgrade in one month; 4 to 5 minutes saved on every new container.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 H0 V20" fill="none" stroke="#E6EAEE" stroke-width="1"/></pattern><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#57606A"/></marker></defs>
+<rect x="0.5" y="0.5" width="479" height="699" rx="14" fill="#F6F8FA"/>
+<rect x="0.5" y="0.5" width="479" height="699" rx="14" fill="url(#grid)" stroke="#D0D7DE"/>
+<text x="24" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#0F766E" font-weight="700" letter-spacing="1.2">PLATE F · GROUTING ROBOT</text>
+<text x="456" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#57606A" letter-spacing="1" text-anchor="end">FABRICA AI</text>
+<path d="M18 52 H462" stroke="#D0D7DE" stroke-width="1"/>
+<rect x="24" y="70" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="124.0" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">LiDAR</text>
+<text x="124.0" y="119" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">RPLIDAR S2E</text>
+<rect x="256" y="70" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="356.0" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Cameras</text>
+<text x="356.0" y="119" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">GMSL · CSI</text>
+<rect x="12" y="152" width="456" height="290" rx="10" fill="none" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="240" y="174" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#0F766E" font-weight="700" letter-spacing="0.6" text-anchor="middle">JETSON · ROS 2 HUMBLE</text>
+<path d="M124 134 V182" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M356 134 V182" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="184" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="124.0" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">SLAM</text>
+<text x="124.0" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">SLAM_TOOLBOX</text>
+<rect x="256" y="184" width="200" height="64" rx="6" fill="#E3F1EF" stroke="#0F766E" stroke-width="1.8"/>
+<text x="356.0" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Segmentation</text>
+<text x="356.0" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">TENSORRT</text>
+<path d="M124 248 V268" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M356 248 V268" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="270" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="124.0" y="299" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Nav2</text>
+<text x="124.0" y="319" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">NAVIGATION</text>
+<rect x="256" y="270" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="356.0" y="299" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Behaviour trees</text>
+<text x="356.0" y="319" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">RUN · CERTIFICATION</text>
+<path d="M224 302 H254" fill="none" stroke="#57606A" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M240 334 V354" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="140" y="356" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="240.0" y="385" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Grouting run</text>
+<text x="240.0" y="405" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">ON SITE · SG</text>
+<rect x="24" y="464" width="200" height="64" rx="6" fill="#FFFFFF" stroke="#57606A" stroke-width="1.3"/>
+<text x="124.0" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">CI runner</text>
+<text x="124.0" y="513" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">ARM64 · WEEKLY</text>
+<rect x="256" y="464" width="200" height="64" rx="6" fill="#E3F1EF" stroke="#0F766E" stroke-width="1.8"/>
+<text x="356.0" y="493" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1F2328" font-weight="600" text-anchor="middle">Encrypted USB</text>
+<text x="356.0" y="513" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#57606A" letter-spacing="0.6" text-anchor="middle">OFFLINE UPDATE</text>
+<path d="M224 496 H254" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M356 464 V430 H340" fill="none" stroke="#57606A" stroke-width="1.6" marker-end="url(#ah)"/>
+<circle cx="124" cy="548" r="3.6" fill="#C2410C"/>
+<path d="M124 548 L124 594" fill="none" stroke="#C2410C" stroke-width="1.3"/>
+<text x="30" y="632" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#C2410C" font-weight="700" letter-spacing="-0.4">1 month</text>
+<text x="30" y="654" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.0" fill="#57606A" letter-spacing="0.6">LIDAR UPGRADE</text>
+<circle cx="356" cy="548" r="3.6" fill="#C2410C"/>
+<path d="M356 548 L356 594" fill="none" stroke="#C2410C" stroke-width="1.3"/>
+<text x="286" y="632" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#C2410C" font-weight="700" letter-spacing="-0.4">−5 min</text>
+<text x="286" y="654" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.0" fill="#57606A" letter-spacing="0.6">PER NEW CONTAINER</text>
+</svg>

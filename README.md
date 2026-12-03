@@ -31,7 +31,7 @@ I am a software engineer in Singapore who builds AI-backed products end to end: 
 
 ## Now
 
-- **Fabrica AI**: sole software engineer on the ROS 2 codebase of an autonomous tile-grouting robot, deployed in Singapore and Australia.
+- **Fabrica AI**: sole software engineer on the ROS 2 codebase of an autonomous tile-grouting robot, deployed in Singapore and Australia. I run its weekly releases, plan and review the work of four engineers, and own perception, field deployment and Jetson bring-up.
 
 ## Selected work
 
@@ -140,17 +140,29 @@ More: [GroceryGrabber](https://github.com/Unknown-Blaze/BrainHacks-Code-Exp), DS
 
 ## Robotics & embedded
 
-- **Fabrica AI**: moved the robot to a new LiDAR in one month, from integration and multi-day soak tests to on-site deployment; offline updates for sites without usable Wi-Fi; TensorRT segmentation on Jetson; behaviour trees for EMC certification.
+- **Fabrica AI**, autonomous tile-grouting robot (see Plate F):
+  - Grout-line segmentation: tuned decoding from 0.77 to 0.86 F1 on 2,613 held-out frames, at half a CPU core on a Jetson Orin NX; TensorRT engine shipped in the image, saving 4 to 5 minutes per container.
+  - New LiDAR (RPLidar S2E) in one month, from integration and soak tests of up to 3.8 days to on-site deployment.
+  - Offline updates for sites without usable Wi-Fi: an encrypted USB drive acting as a Docker registry mirror. Jetson bring-up automated from recovery mode to passing diagnostics in 19 steps.
+  - EMC certification behaviour trees, and a C++ CANopen monitor for the STM32 power boards.
 - **Schaeffler Hub for Advanced Research**: CAN bus master-slave firmware on the XMC4800, with EtherCAT, FreeRTOS and STM32F4.
 - **Microprocessor labs**: line following and obstacle avoidance on the TI-RSLK robot, in C and assembly. [Repo](https://github.com/Unknown-Blaze/Microprocessor-System-Design)
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plates/plate-fabrica-dark.svg">
+    <img alt="Grouting robot: LiDAR and GMSL/CSI cameras feed a ROS 2 Humble stack on a Jetson (SLAM, TensorRT segmentation, Nav2, behaviour trees) that runs the grout; releases go from an ARM64 CI runner to an encrypted USB drive for offline sites; LiDAR upgrade in one month, 5 minutes saved per container" src="assets/plates/plate-fabrica-light.svg" width="440">
+  </picture>
+</p>
+<p align="center"><sub><code>PLATE F</code> Fabrica's grouting robot, from sensors to the offline update</sub></p>
+
 ## Experience
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline/timeline-dark.svg">
-  <img alt="Experience timeline from January 2024 to October 2026: Schaeffler, NTU CCDS, URECA research, Panasonic, MODEC twice, NIE, Final Year Project, MISUMI.AI (to August 2026), Lumerva (to July 2026) and Fabrica AI (since July 2026)" src="assets/timeline/timeline-light.svg" width="100%">
+  <img alt="Experience timeline from January 2024 to today: Schaeffler, NTU CCDS, URECA research, Panasonic, MODEC twice, NIE, Final Year Project, MISUMI.AI (to August 2026), Lumerva (to July 2026) and Fabrica AI (since July 2026)" src="assets/timeline/timeline-light.svg" width="100%">
 </picture>
 <p align="center"><sub>Industry in teal, research in amber, own venture outlined</sub></p>
 
