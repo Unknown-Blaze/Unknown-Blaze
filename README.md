@@ -20,9 +20,9 @@
   <img alt="Rudra Prasadh Ganesh, software engineer: AI, full-stack and robotics" src="assets/banner-light.svg">
 </picture>
 
-I am a software engineer in Singapore who builds AI-backed products end to end: the model, the services around it and the app people use. I now apply that to robots at **Fabrica AI**, after a Computer Engineering degree at NTU Singapore with the Lee Kuan Yew Gold Medal.
+I'm a software engineer in Singapore. At **Fabrica AI** I write the software for an autonomous tile-grouting robot that works on real construction sites: its vision model, its LiDAR, its releases, and the update that reaches it when the site has no Wi-Fi. Before that I built AI products from the model up to the app people use, and finished Computer Engineering at NTU with the Lee Kuan Yew Gold Medal.
 
-<sub><b>Stack</b> · Python · TypeScript · C++ · PyTorch · ROS 2 · React and Next.js · FastAPI and Django · PostgreSQL · Docker · Terraform · AWS</sub>
+<sub><b>Stack</b> · Python · C++ · TypeScript · ROS 2 · PyTorch · TensorRT · NVIDIA Jetson · React and Next.js · FastAPI and Django · PostgreSQL · Docker · Terraform · AWS</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plates/numbers-dark.svg">
@@ -174,6 +174,7 @@ More: [GroceryGrabber](https://github.com/Unknown-Blaze/BrainHacks-Code-Exp), DS
 
 ## How I work
 
+- **Tested where it runs**: a robot change gets soak-tested on hardware before it goes to site, and every release ships through one weekly pipeline.
 - **Typed, then checked by CI**: strict TypeScript, and a GitHub Actions build that stops on a type error before anything deploys.
 - **Written down**: a repository opens with what it does, its result and how to reproduce it, with a pipeline figure where useful.
 - **Small, reversible steps**: one change per commit with a plain imperative message; infrastructure kept as code in Terraform and Docker.
