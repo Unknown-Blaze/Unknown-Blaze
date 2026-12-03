@@ -140,11 +140,11 @@ More: [GroceryGrabber](https://github.com/Unknown-Blaze/BrainHacks-Code-Exp), DS
 
 ## Robotics & embedded
 
-- **Fabrica AI**: perception (LiDAR, cameras), SLAM, navigation, motion planning, behaviour trees and Gazebo simulation. Led a LiDAR upgrade in one month.
+- **Fabrica AI**: moved the robot to a new LiDAR in one month, from integration and multi-day soak tests to on-site deployment; offline updates for sites without usable Wi-Fi; TensorRT segmentation on Jetson; behaviour trees for EMC certification.
 - **Schaeffler Hub for Advanced Research**: CAN bus master-slave firmware on the XMC4800, with EtherCAT, FreeRTOS and STM32F4.
 - **Microprocessor labs**: line following and obstacle avoidance on the TI-RSLK robot, in C and assembly. [Repo](https://github.com/Unknown-Blaze/Microprocessor-System-Design)
 
-![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57?style=flat-square) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 
 ## Experience
 
